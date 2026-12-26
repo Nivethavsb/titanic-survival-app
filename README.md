@@ -6,3 +6,4 @@ Run locally:
 
     pip install -r requirements.txt
     streamlit run app.py
+Live app: https://titanic-survival-app-h8ntswfhs6xg4b6ww97mqu.streamlit.app/
